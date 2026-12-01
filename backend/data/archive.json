@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-11-30T14:44:31+00:00",
+  "updatedAt": "2026-12-01T14:41:05+00:00",
   "days": [
+    {
+      "date": "2026-12-01",
+      "title": "Meet Dice, he's 8 months old!",
+      "subreddit": null,
+      "author": "StrikerEVE",
+      "authorHandle": "StrikerEVE",
+      "authorName": "StrikerEVE 🐉📿",
+      "score": 13,
+      "scoreLabel": "likes",
+      "likes": 13,
+      "permalink": "https://x.com/StrikerEVE/status/2127423670419165475",
+      "postUrl": "https://x.com/StrikerEVE/status/2127423670419165475",
+      "postId": "2127423670419165475",
+      "text": "I wonder if I should post pics of my kitten on here as well  🤔\n\nAnyway~ Meet Dice, he's 8 months old!",
+      "width": 480,
+      "height": 854,
+      "mediaType": "video",
+      "mediaUrl": "https://video.twimg.com/amplify_video/2127423652173869056/vid/avc1/480x854/SihcyQOlnqAHisye.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2127423652173869056/img/K9u_gQDOG79-nj4w.jpg",
+      "bitRate": 950000,
+      "hlsUrl": "https://video.twimg.com/amplify_video/2127423652173869056/pl/QzL0B9iIoVX1Px4r.m3u8?tag=14",
+      "source": "x",
+      "mp4HasAudio": true,
+      "hlsHasAudio": true,
+      "hasAudio": true,
+      "audioMeanDb": -58.0,
+      "audioMaxDb": -43.1,
+      "audioQuiet": true,
+      "blurb": "Their human wondered whether to start posting their kitten here, then went for it: meet Dice, an 8-month-old tuxedo curled up on a gray blanket, eyes shut, with the tiniest pink tongue peeking out.",
+      "pickedAt": "2026-12-01T14:41:05+00:00"
+    },
     {
       "date": "2026-11-30",
       "title": "Everyone look at my kitten, her name is Homura",
@@ -1290,29 +1321,6 @@
       "audioQuiet": false,
       "blurb": "Their human was petting one fluffy cream kitten when the other walked up and sat right on top of him. Sibling logic, captured mid-pile on the bed.",
       "pickedAt": "2026-10-03T13:49:40+00:00"
-    },
-    {
-      "date": "2026-10-02",
-      "title": "2 of my black cats gave birth on the same day",
-      "subreddit": null,
-      "author": "kervsky",
-      "authorHandle": "kervsky",
-      "authorName": "Kervsky | Tired | Meandering",
-      "score": 7,
-      "scoreLabel": "likes",
-      "likes": 7,
-      "permalink": "https://x.com/kervsky/status/2105834843473055909",
-      "postUrl": "https://x.com/kervsky/status/2105834843473055909",
-      "postId": "2105834843473055909",
-      "text": "2 of my black cats gave birth on the same day (yesterday) I'm not sure which kitten was to what mother cat so I placed them in a big box and they're basically co rearing the 5 kittens (4 black, 1 white), I'll need to give them away but I'm partial to keeping the white kitty.",
-      "width": 2827,
-      "height": 3961,
-      "mediaType": "image",
-      "mediaUrl": "https://pbs.twimg.com/media/HTltnniaIAA6GSE.jpg",
-      "thumbnail": "https://pbs.twimg.com/media/HTltnniaIAA6GSE.jpg?name=small",
-      "source": "x",
-      "blurb": "Two black cats had their litters on the same day, so their human put all five newborns (four black, one white) in one big box, and the moms are now raising them together. Here, a mama in a blue collar snuggles the whole crew.",
-      "pickedAt": "2026-10-02T23:57:24+00:00"
     }
   ]
 }

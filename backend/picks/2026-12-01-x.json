@@ -1,0 +1,35 @@
+{
+  "source": "x",
+  "date": "2026-12-01",
+  "postUrl": "https://x.com/StrikerEVE/status/2127423670419165475",
+  "authorHandle": "StrikerEVE",
+  "authorName": "StrikerEVE 🐉📿",
+  "likes": 13,
+  "title": "Meet Dice, he's 8 months old!",
+  "text": "I wonder if I should post pics of my kitten on here as well  🤔\n\nAnyway~ Meet Dice, he's 8 months old! https://t.co/r43dZL30ZT",
+  "blurb": "Their human wondered whether to start posting their kitten here, then went for it: meet Dice, an 8-month-old tuxedo curled up on a gray blanket, eyes shut, with the tiniest pink tongue peeking out.",
+  "xMedia": {
+    "duration_ms": 2766,
+    "height": 854,
+    "media_key": "13_2127423652173869056",
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127423652173869056/img/K9u_gQDOG79-nj4w.jpg",
+    "type": "video",
+    "variants": [
+      {
+        "bit_rate": 632000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2127423652173869056/vid/avc1/320x568/SX223AS2GMTUWFNs.mp4?tag=14"
+      },
+      {
+        "bit_rate": 950000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2127423652173869056/vid/avc1/480x854/SihcyQOlnqAHisye.mp4?tag=14"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2127423652173869056/pl/QzL0B9iIoVX1Px4r.m3u8?tag=14"
+      }
+    ],
+    "width": 480
+  }
+}
