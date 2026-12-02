@@ -1,0 +1,40 @@
+{
+  "source": "x",
+  "date": "2026-12-02",
+  "postUrl": "https://x.com/KoshkaHoxha/status/2127845646392590476",
+  "authorHandle": "KoshkaHoxha",
+  "authorName": "koshka",
+  "likes": 26,
+  "title": "just sittin wit my kitten",
+  "text": "just sittin wit my kitten",
+  "blurb": "Just sittin' with a kitten: a tabby-and-white cat settles into their human's lap for some quiet time outdoors among the autumn leaves, with a quick look out at a sunny lakeside view along the way.",
+  "xMedia": {
+    "duration_ms": 11336,
+    "height": 1280,
+    "media_key": "13_2127845605120606210",
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127845605120606210/img/XL1e4ATnNIcXCJxl.jpg",
+    "type": "video",
+    "variants": [
+      {
+        "bit_rate": 632000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2127845605120606210/vid/avc1/320x568/gd6cfTFk0vsYjZ1t.mp4"
+      },
+      {
+        "bit_rate": 950000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2127845605120606210/vid/avc1/480x852/60PAvvpxnPx5qZ92.mp4"
+      },
+      {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2127845605120606210/vid/avc1/720x1280/1flcNOzRYn7uZ9wu.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2127845605120606210/pl/il_vHnUDv8DB6Dx-.m3u8"
+      }
+    ],
+    "width": 720
+  }
+}
