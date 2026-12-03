@@ -1,0 +1,40 @@
+{
+  "source": "x",
+  "date": "2026-12-03",
+  "postUrl": "https://x.com/Stephdalchemist/status/2128341969344802867",
+  "authorHandle": "Stephdalchemist",
+  "authorName": "Stephanie the alchemist",
+  "likes": 0,
+  "title": "Just finished giving my kitten a bath",
+  "text": "Just finished giving my kitten a bath. \nHis first bath in 2 days. \nHe’s better now, I’m just cuddling him. \nI told him I forgive him but he should never try it again. https://t.co/Lfa5xfCZ2h",
+  "blurb": "Bath time is over (his first in a whole two days, the poster notes). Now a little black kitten is bundled up in a fuzzy leopard-print blanket for forgiveness cuddles, with a firm warning never to try it again.",
+  "xMedia": {
+    "duration_ms": 5468,
+    "height": 1280,
+    "media_key": "13_2128341942941679616",
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128341942941679616/img/VOKYQ1iXobzyr0M4.jpg",
+    "type": "video",
+    "variants": [
+      {
+        "bit_rate": 632000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2128341942941679616/vid/avc1/320x568/G3YuvCceFqpzlwu8.mp4"
+      },
+      {
+        "bit_rate": 950000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2128341942941679616/vid/avc1/480x852/-ZjogAW88KkZlWCu.mp4"
+      },
+      {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2128341942941679616/vid/avc1/720x1280/403r-foB8armXGVC.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2128341942941679616/pl/VsIRdvHQKfSyWAdl.m3u8"
+      }
+    ],
+    "width": 720
+  }
+}
