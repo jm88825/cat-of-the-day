@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-03T14:51:16+00:00",
+  "updatedAt": "2026-12-04T14:49:41+00:00",
   "days": [
+    {
+      "date": "2026-12-04",
+      "title": "My kitten. I had to share this face.",
+      "subreddit": null,
+      "author": "ODIcez7",
+      "authorHandle": "ODIcez7",
+      "authorName": "OD Ice",
+      "score": 0,
+      "scoreLabel": "likes",
+      "likes": 0,
+      "permalink": "https://x.com/ODIcez7/status/2128156820657287590",
+      "postUrl": "https://x.com/ODIcez7/status/2128156820657287590",
+      "postId": "2128156820657287590",
+      "text": "My kitten. I had to share this face.",
+      "width": 768,
+      "height": 1024,
+      "mediaType": "image",
+      "mediaUrl": "https://pbs.twimg.com/media/HYi7V50bsAApRED.jpg",
+      "thumbnail": "https://pbs.twimg.com/media/HYi7V50bsAApRED.jpg?name=small",
+      "source": "x",
+      "blurb": "Some faces just have to be shared, and the poster couldn't resist this one: an up-close portrait of a white-and-gray kitten with big golden eyes and a tiny pink nose, staring straight into your soul.",
+      "pickedAt": "2026-12-04T14:49:41+00:00"
+    },
     {
       "date": "2026-12-03",
       "title": "Just finished giving my kitten a bath",
@@ -1301,29 +1324,6 @@
       "source": "x",
       "blurb": "Good meowning indeed: this fluffy orange-and-white kitten has claimed the desk in front of the computer, one paw stretched out, staring straight into the camera like the morning meeting can begin now.",
       "pickedAt": "2026-10-06T13:49:25+00:00"
-    },
-    {
-      "date": "2026-10-05",
-      "title": "My kitten at 8 months is almost the size of an adult cat",
-      "subreddit": null,
-      "author": "boney_robin",
-      "authorHandle": "boney_robin",
-      "authorName": "Lucy Monostone",
-      "score": 14,
-      "scoreLabel": "likes",
-      "likes": 14,
-      "permalink": "https://x.com/boney_robin/status/2106900675024257438",
-      "postUrl": "https://x.com/boney_robin/status/2106900675024257438",
-      "postId": "2106900675024257438",
-      "text": "My kitten at 8 months is almost the size of an adult cat and has a massively fluffy tail. Is this humble tuxedo kitty part Maine Coon? This apartment isn't big enough for him!",
-      "width": 900,
-      "height": 1200,
-      "mediaType": "image",
-      "mediaUrl": "https://pbs.twimg.com/media/HT02_Nca0AAcKOg.jpg",
-      "thumbnail": "https://pbs.twimg.com/media/HT02_Nca0AAcKOg.jpg?name=small",
-      "source": "x",
-      "blurb": "At just 8 months, this tuxedo kitten is already nearly adult-cat sized, with a massively fluffy tail, and his human suspects a little Maine Coon in the mix. Here he gazes up with big golden eyes, clearly ready to outgrow the apartment.",
-      "pickedAt": "2026-10-05T13:52:00+00:00"
     }
   ]
 }
