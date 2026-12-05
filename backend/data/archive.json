@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-04T14:49:41+00:00",
+  "updatedAt": "2026-12-05T14:48:40+00:00",
   "days": [
+    {
+      "date": "2026-12-05",
+      "title": "Why does my kitten always look traumatized",
+      "subreddit": null,
+      "author": "payanje",
+      "authorHandle": "payanje",
+      "authorName": "Anje 𑣲ᢉ𐭩",
+      "score": 3,
+      "scoreLabel": "likes",
+      "likes": 3,
+      "permalink": "https://x.com/payanje/status/2129120193422995851",
+      "postUrl": "https://x.com/payanje/status/2129120193422995851",
+      "postId": "2129120193422995851",
+      "text": "Why does my kitten always look traumatized",
+      "width": 3105,
+      "height": 1747,
+      "mediaType": "image",
+      "mediaUrl": "https://pbs.twimg.com/media/HYwnhSYXsAArqwJ.jpg",
+      "thumbnail": "https://pbs.twimg.com/media/HYwnhSYXsAArqwJ.jpg?name=small",
+      "source": "x",
+      "blurb": "Their human wants to know why this kitten always looks traumatized, and the evidence is compelling: a fluffy tortoiseshell baby with huge round eyes and a slightly open mouth, staring at the camera like it just heard the most shocking news of the century.",
+      "pickedAt": "2026-12-05T14:48:40+00:00"
+    },
     {
       "date": "2026-12-04",
       "title": "My kitten. I had to share this face.",
@@ -1301,29 +1324,6 @@
       "scoreLabel": "upvotes",
       "pickedAt": "2026-10-07T13:26:40+00:00",
       "blurb": "Two striped orange cats sit side by side on a stairway, both turning to give the camera the same wide-eyed look. According to their human, they're just waiting their turn for the one shared orange braincell."
-    },
-    {
-      "date": "2026-10-06",
-      "title": "good meowning (my kitten)",
-      "subreddit": null,
-      "author": "ohitssanattv",
-      "authorHandle": "ohitssanattv",
-      "authorName": "sana_ ˎˊ˗",
-      "score": 23,
-      "scoreLabel": "likes",
-      "likes": 23,
-      "permalink": "https://x.com/ohitssanattv/status/2107457338085196187",
-      "postUrl": "https://x.com/ohitssanattv/status/2107457338085196187",
-      "postId": "2107457338085196187",
-      "text": "good meowning (my kitten)",
-      "width": 2048,
-      "height": 1821,
-      "mediaType": "image",
-      "mediaUrl": "https://pbs.twimg.com/media/HT8xRzmXIAIDCzZ.jpg",
-      "thumbnail": "https://pbs.twimg.com/media/HT8xRzmXIAIDCzZ.jpg?name=small",
-      "source": "x",
-      "blurb": "Good meowning indeed: this fluffy orange-and-white kitten has claimed the desk in front of the computer, one paw stretched out, staring straight into the camera like the morning meeting can begin now.",
-      "pickedAt": "2026-10-06T13:49:25+00:00"
     }
   ]
 }
