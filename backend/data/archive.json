@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-05T14:48:40+00:00",
+  "updatedAt": "2026-12-06T14:47:04+00:00",
   "days": [
+    {
+      "date": "2026-12-06",
+      "title": "my kitten is watching @jennmcallister.... deadass",
+      "subreddit": null,
+      "author": "kevsvoid",
+      "authorHandle": "kevsvoid",
+      "authorName": "kevin / sultan ⭐",
+      "score": 1,
+      "scoreLabel": "likes",
+      "likes": 1,
+      "permalink": "https://x.com/kevsvoid/status/2129524984636969071",
+      "postUrl": "https://x.com/kevsvoid/status/2129524984636969071",
+      "postId": "2129524984636969071",
+      "text": "my kitten is watching @jennmcallister.... deadass",
+      "width": 1280,
+      "height": 720,
+      "mediaType": "video",
+      "mediaUrl": "https://video.twimg.com/amplify_video/2129524962004480000/vid/avc1/1280x720/nuwZOmiCXpQMapAf.mp4",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129524962004480000/img/0uhprFC7yiJtMjAU.jpg",
+      "bitRate": 2176000,
+      "hlsUrl": "https://video.twimg.com/amplify_video/2129524962004480000/pl/xgO1QERRWMnPc2pg.m3u8",
+      "source": "x",
+      "mp4HasAudio": true,
+      "hlsHasAudio": true,
+      "hasAudio": true,
+      "audioMeanDb": -24.6,
+      "audioMaxDb": -0.4,
+      "audioQuiet": false,
+      "blurb": "Their human swears this kitten is genuinely watching Jenn McAllister, and the setup backs it up: a phone propped in a teddy bear's arms, and one small gray kitten sitting front and center, ears up, totally locked in.",
+      "pickedAt": "2026-12-06T14:47:04+00:00"
+    },
     {
       "date": "2026-12-05",
       "title": "Why does my kitten always look traumatized",
@@ -1304,26 +1335,6 @@
       "scoreLabel": "upvotes",
       "pickedAt": "2026-10-08T13:27:54+00:00",
       "blurb": "This tuxedo cat is ready for Halloween in a zip-up tiger costume, complete with a striped hood and round little ears. White mittens peek out below, and the steady green-eyed stare says this tiger takes the role very seriously."
-    },
-    {
-      "date": "2026-10-07",
-      "title": "Oranges waiting for their turn to get the one braincell",
-      "subreddit": "OneOrangeBraincell",
-      "author": "rutwikdshedge",
-      "score": null,
-      "permalink": "https://www.reddit.com/r/OneOrangeBraincell/comments/1wz48ya/oranges_waiting_for_their_turn_to_get_the_one/",
-      "mediaType": "image",
-      "mediaUrl": "https://i.redd.it/egyah17wyuth1.jpeg",
-      "width": 3072,
-      "height": 4080,
-      "thumbnail": "https://preview.redd.it/egyah17wyuth1.jpeg?width=640&crop=smart&auto=webp&s=f01f82750d3bf60ab4511a0e516db32d24a6ce60",
-      "rank": 44,
-      "source": "reddit",
-      "fetchedVia": "rss",
-      "selection": "random",
-      "scoreLabel": "upvotes",
-      "pickedAt": "2026-10-07T13:26:40+00:00",
-      "blurb": "Two striped orange cats sit side by side on a stairway, both turning to give the camera the same wide-eyed look. According to their human, they're just waiting their turn for the one shared orange braincell."
     }
   ]
 }

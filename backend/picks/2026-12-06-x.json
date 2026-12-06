@@ -1,0 +1,40 @@
+{
+  "source": "x",
+  "date": "2026-12-06",
+  "postUrl": "https://x.com/kevsvoid/status/2129524984636969071",
+  "authorHandle": "kevsvoid",
+  "authorName": "kevin / sultan ⭐",
+  "likes": 1,
+  "title": "my kitten is watching @jennmcallister.... deadass",
+  "text": "my kitten is watching @jennmcallister.... deadass https://t.co/v2mWa0PxYw",
+  "blurb": "Their human swears this kitten is genuinely watching Jenn McAllister, and the setup backs it up: a phone propped in a teddy bear's arms, and one small gray kitten sitting front and center, ears up, totally locked in.",
+  "xMedia": {
+    "duration_ms": 14975,
+    "height": 720,
+    "media_key": "13_2129524962004480000",
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129524962004480000/img/0uhprFC7yiJtMjAU.jpg",
+    "type": "video",
+    "variants": [
+      {
+        "bit_rate": 256000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2129524962004480000/vid/avc1/480x270/FOoeIOMjosOU5Llm.mp4"
+      },
+      {
+        "bit_rate": 832000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2129524962004480000/vid/avc1/640x360/DtJ7l_T4fHlAapFq.mp4"
+      },
+      {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2129524962004480000/vid/avc1/1280x720/nuwZOmiCXpQMapAf.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2129524962004480000/pl/xgO1QERRWMnPc2pg.m3u8"
+      }
+    ],
+    "width": 1280
+  }
+}
