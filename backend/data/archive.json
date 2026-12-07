@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-06T14:47:04+00:00",
+  "updatedAt": "2026-12-07T14:48:34+00:00",
   "days": [
+    {
+      "date": "2026-12-07",
+      "title": "my kitten my kitten :3",
+      "subreddit": null,
+      "author": "hannlbaaI",
+      "authorHandle": "hannlbaaI",
+      "authorName": "sarah ✡️",
+      "score": 114,
+      "scoreLabel": "likes",
+      "likes": 114,
+      "permalink": "https://x.com/hannlbaaI/status/2129887417616204146",
+      "postUrl": "https://x.com/hannlbaaI/status/2129887417616204146",
+      "postId": "2129887417616204146",
+      "text": "my kitten my kitten :3",
+      "width": 648,
+      "height": 432,
+      "mediaType": "image",
+      "mediaUrl": "https://pbs.twimg.com/media/HY7hUTpXsAEHXwU.jpg",
+      "thumbnail": "https://pbs.twimg.com/media/HY7hUTpXsAEHXwU.jpg?name=small",
+      "source": "x",
+      "blurb": "Their human went for a cozy selfie, but this fluffy black cat had other plans, settling in front and center and leaving just her eyes peeking out above all that fur.",
+      "pickedAt": "2026-12-07T14:48:34+00:00"
+    },
     {
       "date": "2026-12-06",
       "title": "my kitten is watching @jennmcallister.... deadass",
@@ -1315,26 +1338,6 @@
       "source": "x",
       "blurb": "Spyro the black kitten is growing up fast, according to their human. Here Spyro lounges on a cat tree in front of a sunny lace curtain, orange collar on and big green eyes locked on the camera.",
       "pickedAt": "2026-10-09T14:12:48+00:00"
-    },
-    {
-      "date": "2026-10-08",
-      "title": "My tuxedo cat is ready for halloween!",
-      "subreddit": "TuxedoCats",
-      "author": "CSKnox1129",
-      "score": null,
-      "permalink": "https://www.reddit.com/r/TuxedoCats/comments/1x05cwf/my_tuxedo_cat_is_ready_for_halloween/",
-      "mediaType": "image",
-      "mediaUrl": "https://i.redd.it/2vfmh76ig3uh1.jpeg",
-      "width": 4284,
-      "height": 5712,
-      "thumbnail": "https://preview.redd.it/2vfmh76ig3uh1.jpeg?width=640&crop=smart&auto=webp&s=c34dc8611267c773e793ce55939ad6368e10f3af",
-      "rank": 39,
-      "source": "reddit",
-      "fetchedVia": "rss",
-      "selection": "random",
-      "scoreLabel": "upvotes",
-      "pickedAt": "2026-10-08T13:27:54+00:00",
-      "blurb": "This tuxedo cat is ready for Halloween in a zip-up tiger costume, complete with a striped hood and round little ears. White mittens peek out below, and the steady green-eyed stare says this tiger takes the role very seriously."
     }
   ]
 }
