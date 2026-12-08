@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-07T14:48:34+00:00",
+  "updatedAt": "2026-12-08T14:44:00+00:00",
   "days": [
+    {
+      "date": "2026-12-08",
+      "title": "my kitten is the cutest living being on earth",
+      "subreddit": null,
+      "author": "marr4life",
+      "authorHandle": "marr4life",
+      "authorName": "марија најбоља",
+      "score": 17,
+      "scoreLabel": "likes",
+      "likes": 17,
+      "permalink": "https://x.com/marr4life/status/2129661013100224961",
+      "postUrl": "https://x.com/marr4life/status/2129661013100224961",
+      "postId": "2129661013100224961",
+      "text": "my kitten is the cutest living being on earth 🥹🥹",
+      "width": 2044,
+      "height": 2048,
+      "mediaType": "image",
+      "mediaUrl": "https://pbs.twimg.com/media/HY4TZp8WwAAxfV3.jpg",
+      "thumbnail": "https://pbs.twimg.com/media/HY4TZp8WwAAxfV3.jpg?name=small",
+      "source": "x",
+      "blurb": "Their human declares this tuxedo kitty the cutest living being on earth, and the evidence is strong: a full-length sprawl across the bed, white paws stretched out to claim the pillow.",
+      "pickedAt": "2026-12-08T14:44:00+00:00"
+    },
     {
       "date": "2026-12-07",
       "title": "my kitten my kitten :3",
@@ -1315,29 +1338,6 @@
       "scoreLabel": "upvotes",
       "pickedAt": "2026-10-10T13:22:40+00:00",
       "blurb": "A fluffy gray tabby folds into a perfect loaf on a waffle-knit blanket, paws tucked out of sight, fixing the camera with a calm green-eyed stare. Their human calls it simply \"my little loaf,\" and honestly, fair."
-    },
-    {
-      "date": "2026-10-09",
-      "title": "My kitten Spyro is growing up",
-      "subreddit": null,
-      "author": "zofloyas",
-      "authorHandle": "zofloyas",
-      "authorName": "𝓢𝓪𝓻𝓪𝓱",
-      "score": 8,
-      "scoreLabel": "likes",
-      "likes": 8,
-      "permalink": "https://x.com/zofloyas/status/2107921721755881936",
-      "postUrl": "https://x.com/zofloyas/status/2107921721755881936",
-      "postId": "2107921721755881936",
-      "text": "My kitten Spyro is growing up (‘:",
-      "width": 1536,
-      "height": 2048,
-      "mediaType": "image",
-      "mediaUrl": "https://pbs.twimg.com/media/HUDXolsWgAAv2D7.jpg",
-      "thumbnail": "https://pbs.twimg.com/media/HUDXolsWgAAv2D7.jpg?name=small",
-      "source": "x",
-      "blurb": "Spyro the black kitten is growing up fast, according to their human. Here Spyro lounges on a cat tree in front of a sunny lace curtain, orange collar on and big green eyes locked on the camera.",
-      "pickedAt": "2026-10-09T14:12:48+00:00"
     }
   ]
 }
